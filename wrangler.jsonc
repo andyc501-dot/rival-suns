@@ -1,0 +1,6 @@
+{
+  // Tells Cloudflare to publish only the files in the "public" folder.
+  "name": "rival-suns",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
